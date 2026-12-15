@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Rebel Burger Demo - Hamburguesas artesanales y combos.">
+    <meta name="theme-color" content="#0f0f11">
+
+    <title>Rebel Burger Demo | Hamburguesas</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">
+        REBEL<span>BURGER</span>
+        <small>EST. 2026</small>
+    </a>
+
+    <a href="#menu" class="nav-link">Explorar menú ↗</a>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="demo-badge">
+                <span class="status-dot"></span>
+                MUESTRA INTERACTIVA
+            </div>
+
+            <p class="eyebrow">NO SOMOS UNA HAMBURGUESA MÁS</p>
+
+            <h1>
+                EL SABOR NO<br>
+                SIGUE <span>REGLAS.</span>
+            </h1>
+
+            <p class="hero-description">
+                Hamburguesas irresistibles, ingredientes de calidad
+                y combinaciones hechas para romper la rutina.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary">
+                    DESCUBRIR MENÚ →
+                </a>
+
+                <a href="#" class="btn-secondary" id="heroWhatsapp">
+                    PEDIR POR WHATSAPP
+                </a>
+            </div>
+
+            <div class="hero-info">
+                <div>
+                    <strong>100%</strong>
+                    <small>ANTOJO</small>
+                </div>
+
+                <div>
+                    <strong>FRESH</strong>
+                    <small>INGREDIENTES</small>
+                </div>
+
+                <div>
+                    <strong>REBEL</strong>
+                    <small>ACTITUD</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1000"
+                alt="Hamburguesa artesanal"
+            >
+
+            <div class="image-label">
+                <span>🔥</span>
+                <div>
+                    <strong>THE REBEL</strong>
+                    <small>LA FAVORITA DE LA CASA</small>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">HECHO PARA DISFRUTAR</p>
+                <h2>NUESTRO <span>MENÚ.</span></h2>
+            </div>
+
+            <p class="menu-subtitle">
+                Elige tu favorito y descubre tu próximo antojo.
+            </p>
+        </div>
+
+        <!-- FILTROS -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="todos">
+                Todos
+            </button>
+
+            <button class="filter-btn" data-filter="hamburguesas">
+                Hamburguesas
+            </button>
+
+            <button class="filter-btn" data-filter="combos">
+                Combos
+            </button>
+        </div>
+
+        <!-- PRODUCTOS -->
+        <div class="product-grid" id="productGrid">
+
+            <article class="product-card"
+                data-category="hamburguesas"
+                data-name="The Rebel"
+                data-price="25000"
+                data-description="Carne artesanal, queso cheddar, vegetales frescos y salsa especial de la casa."
+                data-image="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1000">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                         alt="The Rebel">
+                    <span class="product-tag">POPULAR</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>The Rebel</h3>
+                    <p>Carne artesanal, cheddar y salsa especial.</p>
+
+                    <div class="product-bottom">
+                        <strong>$25.000</strong>
+                        <button class="add-btn" aria-label="Ver The Rebel">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-category="hamburguesas"
+                data-name="Double Trouble"
+                data-price="32000"
+                data-description="Doble carne artesanal, doble cheddar, cebolla caramelizada y salsa BBQ."
+                data-image="https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=1000">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=700"
+                         alt="Double Trouble">
+                    <span class="product-tag">DOBLE CARNE</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Double Trouble</h3>
+                    <p>Doble carne, cheddar y salsa BBQ.</p>
+
+                    <div class="product-bottom">
+                        <strong>$32.000</strong>
+                        <button class="add-btn" aria-label="Ver Double Trouble">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-category="hamburguesas"
+                data-name="Crispy Chicken"
+                data-price="23000"
+                data-description="Pollo crujiente, lechuga fresca, tomate y mayonesa especial."
+                data-image="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=1000">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=700"
+                         alt="Crispy Chicken">
+                </div>
+
+                <div class="product-info">
+                    <h3>Crispy Chicken</h3>
+                    <p>Pollo crujiente y vegetales frescos.</p>
+
+                    <div class="product-bottom">
+                        <strong>$23.000</strong>
+                        <button class="add-btn" aria-label="Ver Crispy Chicken">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-category="combos"
+                data-name="Rebel Combo"
+                data-price="35000"
+                data-description="Hamburguesa The Rebel, papas fritas y bebida personal."
+                data-image="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=1000">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=700"
+                         alt="Rebel Combo">
+                    <span class="product-tag">COMBO</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Rebel Combo</h3>
+                    <p>Hamburguesa, papas y bebida.</p>
+
+                    <div class="product-bottom">
+                        <strong>$35.000</strong>
+                        <button class="add-btn" aria-label="Ver Rebel Combo">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card"
+                data-category="combos"
+                data-name="Mega Rebel"
+                data-price="45000"
+                data-description="Hamburguesa doble carne, papas grandes y bebida fría."
+                data-image="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=1000">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=700"
+                         alt="Mega Rebel">
+                    <span class="product-tag">MEGA COMBO</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Mega Rebel</h3>
+                    <p>Doble hamburguesa, papas y bebida.</p>
+
+                    <div class="product-bottom">
+                        <strong>$45.000</strong>
+                        <button class="add-btn" aria-label="Ver Mega Rebel">+</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal" id="productModal" aria-hidden="true">
+
+        <div class="modal-content" role="dialog" aria-modal="true"
+             aria-labelledby="modalName">
+
+            <button class="close-modal" id="closeModal"
+                    aria-label="Cerrar">×</button>
+
+            <img src="" alt="" id="modalImage">
+
+            <div class="modal-info">
+                <p class="eyebrow">REBEL BURGER EXPERIENCE</p>
+
+                <h2 id="modalName">Producto</h2>
+
+                <p id="modalDescription"></p>
+
+                <strong id="modalPrice"></strong>
+
+                <button class="btn-primary" id="modalWhatsapp">
+                    PEDIR POR WHATSAPP →
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <a href="#" class="logo">
+        REBEL<span>BURGER</span>
+    </a>
+
+    <p>© 2026 Rebel Burger Demo. Prototipo de muestra para portafolio.</p>
+    <p>Diseño conceptual · No representa un restaurante real.</p>
+</footer>
+
+</body>
+</html>
